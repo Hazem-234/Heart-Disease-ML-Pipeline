@@ -1,0 +1,13 @@
+thal
+thalach
+cp
+ca
+age
+oldpeak
+chol
+trestbps
+exang
+slope
+sex
+restecg
+fbs
